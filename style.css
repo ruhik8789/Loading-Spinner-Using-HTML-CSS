@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Round Loading Spinner */
+
+/* .round-spinner {
+    width: 5vw;
+    height: 5vw;
+    border: 14px solid #fff;
+    border-radius: 50%;
+    border-top: 14px solid rgb(5, 5, 244);
+    border-bottom: 14px solid rgb(209, 230, 20);
+    border-left: 14px solid red;
+    border-right: 14px solid green;
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+} */
+
+
+
+
+/* Loader Animation */
+
+/* .loader-dots {
+    width: 60px;
+    aspect-ratio: 4;
+    background: radial-gradient(circle closest-side, #867b7b 90%, #0000) 0/calc(100%/3) 100% space;
+    clip-path: inset(0 100% 0 0);
+    animation: l1 1s steps(4) infinite;
+}
+
+@keyframes l1 {
+    to {
+        clip-path: inset(0 -34% 0 0)
+    }
+} */
+
+.loader-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.dot {
+    width: 22px;
+    height: 22px;
+    background: #000;
+    border-radius: 50%;
+    animation: bounce 0.7s linear infinite;
+}
+.dot:nth-child(2) {
+    animation-delay: 0.1s;
+}
+.dot:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+@keyframes bounce {
+    0% {
+        /* transform: translateY(0); */
+        opacity: 0.2;
+    }
+    100% {
+        /* transform: translateY(-20px); */
+        opacity: 1;
+    }
+}
